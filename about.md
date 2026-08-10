@@ -1,12 +1,12 @@
 # 关于我
 
-你好，我是 **你的名字**。
+你好，我是 **HsuHeinrich**。
 
 这里可以填写你的职业、关注的技术方向、个人经历和联系方式。
 
 ## 联系方式
 
-- GitHub：`https://github.com/你的用户名`
+- GitHub：`https://github.com/HsuHeinrich`
 - Email：`yourname@example.com`
 
 ## 关于博客

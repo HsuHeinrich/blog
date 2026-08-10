@@ -1,4 +1,4 @@
-# 我的博客
+# HsuHeinrich 的博客
 
 > 记录学习、实践与思考。内容使用 Markdown 编写，由 Docsify 实时渲染，并免费托管在 GitHub Pages。
 
